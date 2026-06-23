@@ -1,0 +1,23 @@
+﻿{
+  "mcpAllowlist": [
+    "ms365:get-*",
+    "ms365:list-*",
+    "ms365:download-*",
+    "ms365:parse-*",
+    "ms365:verify-login",
+    "perplexity:*",
+    "telegram-mcp:get_*",
+    "telegram-mcp:list_*",
+    "telegram-mcp:search_*",
+    "telegram-mcp:wait_*",
+    "telegram-mcp:resolve_*",
+    "telegram-mcp:export_*",
+    "Newmind-n8n:list_*",
+    "Newmind-n8n:get_*",
+    "Newmind-n8n:search_*",
+    "HeadUp-n8n:list_*",
+    "HeadUp-n8n:get_*",
+    "HeadUp-n8n:search_*"
+  ],
+  "terminalAllowlist": []
+}
